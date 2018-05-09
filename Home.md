@@ -9,6 +9,9 @@ Welcome to the sum-speaker wiki!
 
 reference : https://steemit.com/kr/@mystarlight/docker
 
-or virtualbox image ( 이 부분은 다른 설치 가이드 참고 )
+or virtualbox image ( 이 부분은 구글링 등을 통한 다른 설치 가이드 참고 )
 
 2. 바탕화면의 Kitematic (Alpha) 클릭
+  - 계속 실패 시 전원 on/off 후 재시도 ( 안되면 메뉴에서 virtualbox 선택 )
+  
+3. 이미지 search에서 django-nginx-mysql 

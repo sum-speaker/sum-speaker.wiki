@@ -9,6 +9,6 @@ Welcome to the sum-speaker wiki!
 
 reference : https://steemit.com/kr/@mystarlight/docker
 
-or virtualbox image
+or virtualbox image ( 이 부분은 다른 설치 가이드 참고 )
 
-2. 
+2. 바탕화면의 Kitematic (Alpha) 클릭

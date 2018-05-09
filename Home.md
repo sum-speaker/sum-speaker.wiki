@@ -4,7 +4,7 @@ Welcome to the sum-speaker wiki!
 
  - docker for windows( window 10 )
     --> https://www.docker.com/community-edition#/download
- - ****docker toolbox ( under window10 : window 8, 7 ....)
+ - **docker toolbox ( under window10 : window 8, 7 ....)**
     --> https://docs.docker.com/toolbox/overview/#whats-in-the-box
 
 reference : https://steemit.com/kr/@mystarlight/docker

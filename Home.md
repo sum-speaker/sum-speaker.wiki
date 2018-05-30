@@ -33,7 +33,9 @@ pull request 할 때 자기 저장소에 fork한 저장소가 remote 보다 뒤�
 db clear
 --> Keywords : 127.0.0.1:8000/debug/cleardb
 
+
 < 전체 reset >
+
 rm db.sqlite3 sum_summary/migration/*.py accounts/*.py
 
 python manage.py makemigrations

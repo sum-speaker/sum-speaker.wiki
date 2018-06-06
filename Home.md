@@ -38,7 +38,7 @@ db clear
 
 < 전체 reset >
 
-find ./ -type d -name \_\_pycache\_\_ -exec rm -rf {} \;
+find ./ -type d -name \_\_pycache\_\_ -exec rm -rf {} \\;
 
 rm db.sqlite3 sum_summary/migrations/\*.py accounts/migrations/\*.py
 
